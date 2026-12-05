@@ -1,0 +1,21 @@
+
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.glass.telegram'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.glass.telegram'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '1.0'
+    }
+}
+
+dependencies {
+    compileOnly 'de.robv.android.xposed:api:82'
+}
